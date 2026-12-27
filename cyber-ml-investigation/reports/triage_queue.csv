@@ -1,0 +1,89 @@
+session_id,account_id,failed_attempts_10m,distinct_ips_24h,device_unrecognized,off_hours,mfa_failures_10m,travel_speed_kmh,risk_score,observed_signals
+S009-02,demo-009,2,5,1,1,1,989.3,1.0,multiple IPs; unrecognized device; off-hours sign-in; high inferred travel speed
+S009-07,demo-009,3,1,0,1,2,1756.5,1.0,off-hours sign-in; MFA failures; high inferred travel speed
+S016-16,demo-016,3,4,1,1,2,491.2,1.0,multiple IPs; unrecognized device; off-hours sign-in; MFA failures
+S010-12,demo-010,6,3,0,1,2,1248.6,1.0,repeated failed logins; off-hours sign-in; MFA failures; high inferred travel speed
+S016-18,demo-016,6,7,1,0,3,411.4,1.0,repeated failed logins; multiple IPs; unrecognized device; MFA failures
+S018-01,demo-018,4,2,0,1,3,1264.3,1.0,repeated failed logins; off-hours sign-in; MFA failures; high inferred travel speed
+S019-05,demo-019,6,5,1,1,2,22.1,1.0,repeated failed logins; multiple IPs; unrecognized device; off-hours sign-in; MFA failures
+S018-07,demo-018,5,4,1,1,6,582.2,1.0,repeated failed logins; multiple IPs; unrecognized device; off-hours sign-in; MFA failures
+S025-16,demo-025,5,4,1,0,1,407.3,1.0,repeated failed logins; multiple IPs; unrecognized device
+S030-20,demo-030,5,5,1,0,2,252.0,1.0,repeated failed logins; multiple IPs; unrecognized device; MFA failures
+S024-03,demo-024,7,2,1,1,5,363.6,1.0,repeated failed logins; unrecognized device; off-hours sign-in; MFA failures
+S024-18,demo-024,7,3,0,1,1,829.6,1.0,repeated failed logins; off-hours sign-in; high inferred travel speed
+S025-01,demo-025,2,6,1,1,3,1160.5,1.0,multiple IPs; unrecognized device; off-hours sign-in; MFA failures; high inferred travel speed
+S125-11,demo-125,3,4,0,0,1,3166.1,1.0,multiple IPs; high inferred travel speed
+S112-12,demo-112,4,2,1,1,3,595.3,1.0,repeated failed logins; unrecognized device; off-hours sign-in; MFA failures
+S143-12,demo-143,1,5,1,1,2,906.0,1.0,multiple IPs; unrecognized device; off-hours sign-in; MFA failures; high inferred travel speed
+S112-08,demo-112,6,4,0,0,2,1158.0,1.0,repeated failed logins; multiple IPs; MFA failures; high inferred travel speed
+S112-10,demo-112,3,2,1,1,3,1307.3,1.0,unrecognized device; off-hours sign-in; MFA failures; high inferred travel speed
+S093-09,demo-093,7,5,1,0,1,394.4,1.0,repeated failed logins; multiple IPs; unrecognized device
+S104-20,demo-104,3,4,1,1,1,685.5,1.0,multiple IPs; unrecognized device; off-hours sign-in
+S104-19,demo-104,4,4,1,1,3,148.8,1.0,repeated failed logins; multiple IPs; unrecognized device; off-hours sign-in; MFA failures
+S093-18,demo-093,8,4,1,1,0,284.7,1.0,repeated failed logins; multiple IPs; unrecognized device; off-hours sign-in
+S093-19,demo-093,4,3,1,0,2,1063.5,1.0,repeated failed logins; unrecognized device; MFA failures; high inferred travel speed
+S069-21,demo-069,3,5,0,0,0,1240.6,1.0,multiple IPs; high inferred travel speed
+S156-23,demo-156,7,3,1,1,1,215.8,1.0,repeated failed logins; unrecognized device; off-hours sign-in
+S185-18,demo-185,4,5,1,1,3,148.9,1.0,repeated failed logins; multiple IPs; unrecognized device; off-hours sign-in; MFA failures
+S176-03,demo-176,5,3,1,0,2,624.5,1.0,repeated failed logins; unrecognized device; MFA failures
+S227-01,demo-227,3,6,1,0,2,333.3,1.0,multiple IPs; unrecognized device; MFA failures
+S230-18,demo-230,4,6,1,1,4,1162.4,1.0,repeated failed logins; multiple IPs; unrecognized device; off-hours sign-in; MFA failures; high inferred travel speed
+S237-03,demo-237,10,3,1,0,1,462.7,1.0,repeated failed logins; unrecognized device
+S192-17,demo-192,6,6,1,1,2,848.6,1.0,repeated failed logins; multiple IPs; unrecognized device; off-hours sign-in; MFA failures; high inferred travel speed
+S176-02,demo-176,2,6,0,0,3,810.7,1.0,multiple IPs; MFA failures; high inferred travel speed
+S172-23,demo-172,4,4,1,1,2,390.5,1.0,repeated failed logins; multiple IPs; unrecognized device; off-hours sign-in; MFA failures
+S175-15,demo-175,0,3,1,1,1,1771.0,1.0,unrecognized device; off-hours sign-in; high inferred travel speed
+S150-07,demo-150,7,5,1,0,0,953.2,1.0,repeated failed logins; multiple IPs; unrecognized device; high inferred travel speed
+S172-11,demo-172,7,5,1,0,0,1584.9,1.0,repeated failed logins; multiple IPs; unrecognized device; high inferred travel speed
+S156-11,demo-156,4,1,1,1,5,148.1,1.0,repeated failed logins; unrecognized device; off-hours sign-in; MFA failures
+S152-21,demo-152,4,4,1,1,2,130.6,1.0,repeated failed logins; multiple IPs; unrecognized device; off-hours sign-in; MFA failures
+S143-14,demo-143,7,3,0,0,3,689.1,1.0,repeated failed logins; MFA failures
+S038-07,demo-038,1,5,0,1,3,358.4,0.9999,multiple IPs; off-hours sign-in; MFA failures
+S024-22,demo-024,4,3,1,1,0,791.5,0.9999,repeated failed logins; unrecognized device; off-hours sign-in; high inferred travel speed
+S045-14,demo-045,3,4,1,1,2,141.0,0.9999,multiple IPs; unrecognized device; off-hours sign-in; MFA failures
+S165-02,demo-165,3,3,0,1,2,714.8,0.9999,off-hours sign-in; MFA failures
+S125-23,demo-125,5,3,0,0,3,181.1,0.9999,repeated failed logins; MFA failures
+S066-10,demo-066,6,4,0,0,2,227.8,0.9999,repeated failed logins; multiple IPs; MFA failures
+S069-14,demo-069,3,4,1,1,2,209.3,0.9999,multiple IPs; unrecognized device; off-hours sign-in; MFA failures
+S176-21,demo-176,4,2,0,1,0,1229.5,0.9999,repeated failed logins; off-hours sign-in; high inferred travel speed
+S233-23,demo-233,4,4,1,0,2,203.1,0.9999,repeated failed logins; multiple IPs; unrecognized device; MFA failures
+S038-10,demo-038,4,4,1,0,1,329.3,0.9998,repeated failed logins; multiple IPs; unrecognized device
+S024-02,demo-024,3,6,0,0,2,230.5,0.9998,multiple IPs; MFA failures
+S125-03,demo-125,8,3,0,0,0,494.2,0.9997,repeated failed logins
+S086-01,demo-086,3,1,1,0,4,107.2,0.9997,unrecognized device; MFA failures
+S237-17,demo-237,3,2,0,1,3,422.0,0.9997,off-hours sign-in; MFA failures
+S113-14,demo-113,2,3,1,1,1,638.6,0.9997,unrecognized device; off-hours sign-in
+S024-21,demo-024,3,5,1,0,1,215.9,0.9994,multiple IPs; unrecognized device
+S192-22,demo-192,4,3,1,1,1,237.0,0.9992,repeated failed logins; unrecognized device; off-hours sign-in
+S096-20,demo-096,4,4,0,1,1,367.0,0.999,repeated failed logins; multiple IPs; off-hours sign-in
+S165-03,demo-165,1,6,0,1,0,719.4,0.9988,multiple IPs; off-hours sign-in
+S093-03,demo-093,1,1,1,1,2,613.8,0.9983,unrecognized device; off-hours sign-in; MFA failures
+S112-16,demo-112,2,3,1,1,2,152.2,0.9983,unrecognized device; off-hours sign-in; MFA failures
+S055-08,demo-055,2,3,1,1,1,425.9,0.9983,unrecognized device; off-hours sign-in
+S113-17,demo-113,5,3,1,1,0,143.0,0.9943,repeated failed logins; unrecognized device; off-hours sign-in
+S165-20,demo-165,0,3,1,0,1,693.6,0.9943,unrecognized device
+S104-18,demo-104,3,2,1,0,1,408.0,0.993,unrecognized device
+S024-05,demo-024,5,2,0,0,1,442.4,0.9927,repeated failed logins
+S150-03,demo-150,4,1,0,0,2,464.5,0.9924,repeated failed logins; MFA failures
+S125-09,demo-125,3,5,0,0,1,234.5,0.9923,multiple IPs
+S150-05,demo-150,2,5,0,0,1,356.5,0.991,multiple IPs
+S176-15,demo-176,2,2,1,1,2,108.7,0.9897,unrecognized device; off-hours sign-in; MFA failures
+S112-07,demo-112,1,3,0,0,2,516.5,0.9885,MFA failures
+S079-17,demo-079,5,3,0,1,1,100.5,0.9879,repeated failed logins; off-hours sign-in
+S006-04,demo-006,3,4,1,1,0,170.9,0.9873,multiple IPs; unrecognized device; off-hours sign-in
+S055-01,demo-055,6,2,1,0,0,192.6,0.9872,repeated failed logins; unrecognized device
+S221-10,demo-221,3,3,1,1,1,56.5,0.9872,unrecognized device; off-hours sign-in
+S233-04,demo-233,1,6,0,1,1,167.7,0.9865,multiple IPs; off-hours sign-in
+S009-11,demo-009,3,1,0,0,1,801.8,0.9852,high inferred travel speed
+S113-15,demo-113,1,1,1,0,2,476.3,0.9834,unrecognized device; MFA failures
+S038-15,demo-038,5,2,0,1,1,220.0,0.9827,repeated failed logins; off-hours sign-in
+S152-12,demo-152,5,1,1,1,0,324.9,0.9809,repeated failed logins; unrecognized device; off-hours sign-in
+S069-20,demo-069,5,2,0,1,1,198.4,0.9791,repeated failed logins; off-hours sign-in
+S127-21,demo-127,1,2,1,1,1,437.5,0.9784,unrecognized device; off-hours sign-in
+S152-18,demo-152,6,2,0,1,1,11.3,0.9689,repeated failed logins; off-hours sign-in
+S025-03,demo-025,3,1,0,1,2,309.5,0.9663,off-hours sign-in; MFA failures
+S114-02,demo-114,1,5,1,1,0,177.5,0.9663,multiple IPs; unrecognized device; off-hours sign-in
+S192-23,demo-192,1,4,1,0,0,457.8,0.9656,multiple IPs; unrecognized device
+S176-18,demo-176,2,1,1,0,2,218.6,0.9548,unrecognized device; MFA failures
+S112-20,demo-112,2,2,0,0,0,917.9,0.952,high inferred travel speed
+S228-15,demo-228,3,2,0,1,1,357.9,0.9417,off-hours sign-in
